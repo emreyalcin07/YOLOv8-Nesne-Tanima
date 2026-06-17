@@ -16,13 +16,17 @@ Bu proje, **YOLOv8** kullanarak inşaat/iş sahalarındaki kişisel koruyucu don
 
 ```
 .
-├── hardhat_detection_yolov8.ipynb   # Eğitim, değerlendirme ve görselleştirme kodları
-├── YOLOv8_Nesne_Tanima_Rapor_final.SONN.docx   # Proje raporu
-├── requirements.txt                  # Python bağımlılıkları
+├── hardhat_detection_yolov8.ipynb            # Eğitim, değerlendirme ve görselleştirme kodları
+├── REPORT.md                                  # Proje raporu (GitHub'da görüntülenebilir)
+├── YOLOv8_Nesne_Tanima_Rapor_final.SONN.docx  # Proje raporu (Word)
+├── images/                                    # Rapor görselleri (grafikler, sonuçlar)
+├── requirements.txt                           # Python bağımlılıkları
 ├── .gitignore
 ├── LICENSE
 └── README.md
 ```
+
+Projenin detaylı raporu için **[REPORT.md](REPORT.md)** dosyasına bakabilirsiniz.
 
 ## 🚀 Kurulum ve Çalıştırma
 
